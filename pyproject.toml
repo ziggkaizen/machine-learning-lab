@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "machine-learning-lab"
+version = "0.1.0"
+description = "Educational machine learning experiments and visualizations."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ziggkaizen" }]
+dependencies = [
+    "matplotlib==3.10.8",
+    "scikit-learn==1.8.0",
+]
+
+[project.urls]
+Repository = "https://github.com/ziggkaizen/machine-learning-lab"
+
+# This is currently a collection of standalone scripts, not an importable
+# package. Installing the project installs its declared dependencies.
+[tool.setuptools]
+packages = []
+py-modules = []
